@@ -65,6 +65,10 @@ Tested so far: creating a mechanic, taking a job, the 3D Workshop, tools and par
 
 You can also build from Terminal with `./build.sh /path/to/your/disc.cue`. How the translation works, the full list of checked files, the development tools and the release process are in [docs/TECHNICAL.md](docs/TECHNICAL.md).
 
+## How it was made
+
+The recompilation was done by an AI coding agent under my direction. It adapted the x86-to-C recompiler to this game, wrote the Mac runtime (Metal graphics, sound, input) and the Builder, and checked the result with scripted test runs.
+
 ## Legal
 
 This project is not affiliated with Snap-on, Activision or the game's developers; their names and trademarks belong to their owners. The repository holds no game code, data or assets. The screenshots above were taken from the port running on a Mac. Third-party source licenses are in [`third_party/`](third_party/).
